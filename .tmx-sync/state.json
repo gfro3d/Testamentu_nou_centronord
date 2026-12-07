@@ -32,6 +32,13 @@
       "excluded_references": [
         "Lc17,36"
       ]
+    },
+    "Giovanni_it_sc_centro_nord.tmx": {
+      "sha256": "20c50ac218b9ba2a65bae008c93c57f4cf13d8016e67a4c7e629ddf7a59a9267",
+      "units": 51,
+      "first": "Gv1,1",
+      "last": "Gv1,51",
+      "excluded_references": []
     }
   }
 }

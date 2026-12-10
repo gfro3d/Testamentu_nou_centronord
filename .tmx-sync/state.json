@@ -25,12 +25,13 @@
       ]
     },
     "Luca_it_sc_centro_nord.tmx": {
-      "sha256": "dfd6a4edd046417e1126838c77ee98680deaf9c9cdd4c182fa3745c3b109a4ee",
-      "units": 1041,
+      "sha256": "78d57606ce8dd0d894c41ea450a788bf6b89d36c5234ee0b84eca63bf7109b3a",
+      "units": 1149,
       "first": "Lc1,1",
-      "last": "Lc22,71",
+      "last": "Lc24,53",
       "excluded_references": [
-        "Lc17,36"
+        "Lc17,36",
+        "Lc23,17"
       ]
     },
     "Giovanni_it_sc_centro_nord.tmx": {

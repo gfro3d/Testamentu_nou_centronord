@@ -35,10 +35,10 @@
       ]
     },
     "Giovanni_it_sc_centro_nord.tmx": {
-      "sha256": "b1d1f401b2b4b765b75438512622d3d3bc71e613a2705dfb9cc379aee1f605fb",
-      "units": 139,
+      "sha256": "6488b20badc43e2a73473c85a6f03c46d4899c4d94b7a0eb36e07f3ea2f8ac4f",
+      "units": 166,
       "first": "Gv1,1",
-      "last": "Gv4,27",
+      "last": "Gv4,54",
       "excluded_references": []
     }
   }

@@ -1012,5 +1012,248 @@
         <seg>Gv3,36 Chie credet in su Fizu tenet sa bida eterna; chie imbetzes non ponet in mente a su Fizu no at a bìdere sa bida, ma s'ira de Deus abbarrat in subra de issu».</seg>
       </tuv>
     </tu>
+    <tu tuid="Gv4_1">
+      <prop type="x-reference">Gv4,1</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,1 Quando il Signore venne a sapere che i farisei avevan sentito dire: Gesù fa più discepoli e battezza più di Giovanni</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,1 Duncas, su Sennore/Gesùs, comente aiat ischidu chi sos fariseos aiant intesu narende chi Gesùs fit faghende e batizende prus dischentes de Giuanne</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_2">
+      <prop type="x-reference">Gv4,2</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,2 - sebbene non fosse Gesù in persona che battezzava, ma i suoi discepoli -,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,2 - sende chi fit Gesùs etotu batizende, ma sos dischentes suos -,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_3">
+      <prop type="x-reference">Gv4,3</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,3 lasciò la Giudea e si diresse di nuovo verso la Galilea.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,3 aiat lassadu sa Giudea e fit torradu a mòvere conca a sa Galilea/fit mòvidu torra a Galilea.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_4">
+      <prop type="x-reference">Gv4,4</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,4 Doveva perciò attraversare la Samaria.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,4 Li tocaiat, tando, a colare in Samaria/ Depiat, tando, rugrare sa Samaria.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_5">
+      <prop type="x-reference">Gv4,5</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,5 Giunse pertanto ad una città della Samaria chiamata Sicàr, vicina al terreno che Giacobbe aveva dato a Giuseppe suo figlio:</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,5 Fit arribbadu, tando, a una tzitade de sa Samaria narada Sicàr, a curtzu a su terrinu chi Giacobbu li aiat dadu a fizu suo Zosepe:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_6">
+      <prop type="x-reference">Gv4,6</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,6 qui c'era il pozzo di Giacobbe. Gesù dunque, stanco del viaggio, sedeva presso il pozzo. Era verso mezzogiorno.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,6 inoghe bi fit su putzu de Giacobbu. Gesùs, tando, istracu dae su biazu, fit sètzidu in s'oru de su putzu etotu. Fit ora de mesudie.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_7">
+      <prop type="x-reference">Gv4,7</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,7 Arrivò intanto una donna di Samaria ad attingere acqua. Le disse Gesù: "Dammi da bere".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,7 Fit arribbada una fèmina dae Samaria a ùmprere abba. Li aiat naradu a Gesùs: «Dae·mi a bìbere».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_8">
+      <prop type="x-reference">Gv4,8</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,8 I suoi discepoli infatti erano andati in città a far provvista di cibi.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,8 Sos dischentes suos, difatis, fint andados a bidda a fàghere sa provista de cosa de mandigare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_9">
+      <prop type="x-reference">Gv4,9</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,9 Ma la Samaritana gli disse: "Come mai tu, che sei Giudeo, chiedi da bere a me, che sono una donna samaritana?". I Giudei infatti non mantengono buone relazioni con i Samaritani.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,9 Ma sa Samaritana li aiat naradu: «Comente mai/ est chi tue, chi ses Zudeu/essende tue Zudeu, mi pedis de ti dare a bìbere a mie, chi so una fèmina samaritana?». Sos Zudeos difatis, non tratant (bene) cun sos Samaritanos.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_10">
+      <prop type="x-reference">Gv4,10</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,10 Gesù le rispose: "Se tu conoscessi il dono di Dio e chi è colui che ti dice: "Dammi da bere!", tu stessa gliene avresti chiesto ed egli ti avrebbe dato acqua viva".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,10 Gesùs li aiat rispòndidu: «Si esseres connotu su donu de Deus e chie est su chi t'est narende: «Dae·mi a bìbere!», tue etotu nde li aias àpidu pedidu e issu ti aiat àpidu dadu abba biva».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_11">
+      <prop type="x-reference">Gv4,11</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,11 Gli disse la donna: "Signore, tu non hai un mezzo per attingere e il pozzo è profondo; da dove hai dunque quest'acqua viva?</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,11 Sa fèmina li aiat naradu: «Sennore, tue non zughes/tenes unu puale/isterzu pro ùmprere e su putzu est fungudu; dae ue nche l'as pigada/dae ue la tenes, tando, cust'abba biva?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_12">
+      <prop type="x-reference">Gv4,12</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,12 Sei tu forse più grande del nostro padre Giacobbe, che ci diede questo pozzo e ne bevve lui con i suoi figli e il suo gregge?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,12 Non ses tue (fortzis) prus mannu de babbu nostru Giacobbu, chi nos at dadu custu putzu e nd'aiat bìbidu issu paris cun fizos suos e cun su tazu suo?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_13">
+      <prop type="x-reference">Gv4,13</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,13 Rispose Gesù: "Chiunque beve di quest'acqua avrà di nuovo sete;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,13 Aiat rispòndidu Gesùs e li aiat naradu: «Chie si siat bibat dae cust'abba at tènnere torra sìdiu;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_14">
+      <prop type="x-reference">Gv4,14</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,14 ma chi beve dell'acqua che io gli darò, non avrà mai più sete, anzi, l'acqua che io gli darò diventerà in lui sorgente di acqua che zampilla per la vita eterna".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,14 ma chie bibet dae s'abba chi deo li apo a dare, no at a tènnere mai prus sìdiu, antzis, s'abba chi l'apo a dare deo in issu s'at a fàghere una bena de abba chi irrùsciat/ischìtzinat/irruscinende/ischitzinende pro sa bida eterna».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_15">
+      <prop type="x-reference">Gv4,15</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,15 "Signore, gli disse la donna, dammi di quest'acqua, perché non abbia più sete e non continui a venire qui ad attingere acqua".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,15 Li aiat naradu sa fèmina: «Sennore, dae·mi cust'abba, pro chi non tenza prus sìdiu e pro non sighire a bènnere a inoghe a ùmprere s'abba».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_16">
+      <prop type="x-reference">Gv4,16</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,16 Le disse: "Va' a chiamare tuo marito e poi ritorna qui".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,16 Li aiat naradu (Gesùs): «Bae, muti a maridu tuo e a pustis torra a inoghe».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_17">
+      <prop type="x-reference">Gv4,17</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,17 Rispose la donna: "Non ho marito". Le disse Gesù: "Hai detto bene "non ho marito";</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,17 Sa fèmina aiat rispòndidu e aiat naradu: «Non tenzo maridu». Li aiat naradu Gesùs: «Zai as naradu bene chi "non tenzo maridu";</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_18">
+      <prop type="x-reference">Gv4,18</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,18 infatti hai avuto cinque mariti e quello che hai ora non è tuo marito; in questo hai detto il vero".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,18 ca as tentu chimbe maridos e su chi tenes como no est maridu tuo; in custu zai as naradu su beru».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_19">
+      <prop type="x-reference">Gv4,19</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,19 Gli replicò la donna: "Signore, vedo che tu sei un profeta.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,19 Li aiat naradu sa fèmina: «Sennore, so bidende chi ses unu profeta».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_20">
+      <prop type="x-reference">Gv4,20</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,20 I nostri padri hanno adorato Dio sopra questo monte e voi dite che è Gerusalemme il luogo in cui bisogna adorare".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,20 Babbos nostros ant adoradu a Deus in subra de custu monte e bois sezis narende chi est Gerusalemme su logu ue/chi est pretzisu/cheret a adorare».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_21">
+      <prop type="x-reference">Gv4,21</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,21 Gesù le dice: "Credimi, donna, è giunto il momento in cui né su questo monte, né in Gerusalemme adorerete il Padre.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,21 Gesùs li narat: «Crede·mi, fèmina, chi est arribbada s'ora chi nè in monte, nè in Gerusalemme azis a adorare a su Babbu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_22">
+      <prop type="x-reference">Gv4,22</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,22 Voi adorate quel che non conoscete, noi adoriamo quello che conosciamo, perché la salvezza viene dai Giudei.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,22 Bois adorades su chi non connoschides, nois adoramus su chi connoschimus, ca sa sarvesa benit dae sos Zudeos.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_23">
+      <prop type="x-reference">Gv4,23</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,23 Ma è giunto il momento, ed è questo, in cui i veri adoratori adoreranno il Padre in spirito e verità; perché il Padre cerca tali adoratori.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,23 Ma est bènnida s'ora, e est como, chi sos adoradores berdaderos ant a adorare a su Babbu in ispìritu e in beridade; ca su Babbu chircat a cussos adoradores.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_24">
+      <prop type="x-reference">Gv4,24</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,24 Dio è spirito, e quelli che lo adorano devono adorarlo in spirito e verità".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,24 Deus est ispìritu, e sos chi l'adorant lu devent adorare/est pretzisu chi l'adorent in ispìritu e in beridade».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_25">
+      <prop type="x-reference">Gv4,25</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,25 Gli rispose la donna: "So che deve venire il Messia (cioè il Cristo): quando egli verrà, ci annunzierà ogni cosa".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,25 Li aiat rispòndidu sa fèmina: «Isco chi est benende su Messia (su chi li narant su Cristos): cando issu at a bènnere, nos at a annuntziare cada cosa».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_26">
+      <prop type="x-reference">Gv4,26</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,26 Le disse Gesù: "Sono io, che ti parlo".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,26 Li aiat naradu Gesùs: «So deo, chi ti so faeddende/deo so, su chi t'est faeddende».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv4_27">
+      <prop type="x-reference">Gv4,27</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv4,27 In quel momento giunsero i suoi discepoli e si meravigliarono che stesse a discorrere con una donna. Nessuno tuttavia gli disse: "Che desideri?", o: "Perché parli con lei?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv4,27 In cuddu momentu fint arribbados sos dischentes suos e si fint meravizados chi fit faeddende cun una fèmina. Mancari gasi, nemos li aiat naradu: «Ite ses chirchende?», o: «Ello aite ses faeddende cun issa?».</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>

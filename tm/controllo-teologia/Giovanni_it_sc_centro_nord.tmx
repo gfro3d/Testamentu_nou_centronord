@@ -1018,7 +1018,7 @@
         <seg>Gv4,1 Quando il Signore venne a sapere che i farisei avevan sentito dire: Gesù fa più discepoli e battezza più di Giovanni</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,1 Duncas, su Sennore/Gesùs, comente aiat ischidu chi sos fariseos aiant intesu narende chi Gesùs fit faghende e batizende prus dischentes de Giuanne</seg>
+        <seg>Gv4,1 Duncas, Gesùs, comente aiat ischidu chi sos fariseos aiant intesu narende chi fit faghende e batizende prus dischentes de Giuanne</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_2">
@@ -1027,7 +1027,7 @@
         <seg>Gv4,2 - sebbene non fosse Gesù in persona che battezzava, ma i suoi discepoli -,</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,2 - sende chi non fit Gesùs etotu batizende, ma sos dischentes suos -,</seg>
+        <seg>Gv4,2 - mancari no esseret Gesùs etotu chi batizaiat, ma sos dischentes suos -,</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_3">
@@ -1036,7 +1036,7 @@
         <seg>Gv4,3 lasciò la Giudea e si diresse di nuovo verso la Galilea.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,3 aiat lassadu sa Giudea e fit torradu a mòvere conca a sa Galilea/fit mòvidu torra a Galilea.</seg>
+        <seg>Gv4,3 aiat lassadu sa Giudea e fit torradu in Galilea.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_4">
@@ -1045,7 +1045,7 @@
         <seg>Gv4,4 Doveva perciò attraversare la Samaria.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,4 Li tocaiat, tando, a colare in Samaria/ Depiat, tando, rugrare sa Samaria.</seg>
+        <seg>Gv4,4 Li tocaiat, tando, a rugrare sa Samaria.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_5">
@@ -1054,7 +1054,7 @@
         <seg>Gv4,5 Giunse pertanto ad una città della Samaria chiamata Sicàr, vicina al terreno che Giacobbe aveva dato a Giuseppe suo figlio:</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,5 Fit arribbadu, tando, a una tzitade de sa Samaria narada Sicàr, a curtzu a su terrinu chi Giacobbu li aiat dadu a fizu suo Zosepe:</seg>
+        <seg>Gv4,5 Fit arribbadu, duncas, a una tzitade de sa Samaria narada Sicàr, a curtzu a su terrinu chi Giacobbu li aiat dadu a fizu suo Zosepe:</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_6">
@@ -1063,7 +1063,7 @@
         <seg>Gv4,6 qui c'era il pozzo di Giacobbe. Gesù dunque, stanco del viaggio, sedeva presso il pozzo. Era verso mezzogiorno.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv4,6 inoghe bi fit su putzu de Giacobbu. Gesùs, tando, istracu dae su biazu, gasi si fit sètzidu in s'oru de su putzu. Fit ora de mesudie.</seg>
+        <seg>Gv4,6 inie bi fit su putzu de Giacobbu. Gesùs, tando, istracu dae su biazu, gasi si fit sètzidu in s'oru de su putzu. Fit ora de mesudie.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv4_7">
